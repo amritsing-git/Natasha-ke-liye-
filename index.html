@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Natasha ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="petals" id="petals"></div>
+
+<main class="container">
+
+  <div class="top-note">♥ A LITTLE SURPRISE, MADE WITH LOVE ♥</div>
+
+  <!-- SCREEN 1 -->
+  <section class="screen active" id="welcome">
+    <div class="eyebrow">JUST FOR YOU</div>
+    <div class="flower">🌷</div>
+
+    <h1>Hey, Natasha<span>.</span></h1>
+
+    <p class="description">
+      Aaj tumhare liye kuch special hai.<br>
+      So take a deep breath, smile a little<br>
+      and open this tiny surprise. ❤️
+    </p>
+
+    <button class="main-btn" onclick="nextScreen('birthday')">
+      Open My Surprise 💌
+    </button>
+
+    <p class="whisper">Psst... keep smiling ✨</p>
+  </section>
+
+
+  <!-- SCREEN 2 -->
+  <section class="screen" id="birthday">
+    <div class="eyebrow">TODAY IS ALL ABOUT YOU</div>
+
+    <div class="cake">🎂</div>
+
+    <p class="script">A day made brighter because...</p>
+
+    <h2 class="birthday-title">
+      HAPPY<br>
+      <span>BIRTHDAY</span><br>
+      NATASHA!
+    </h2>
+
+    <div class="date">15 DECEMBER · YOUR SPECIAL DAY</div>
+
+    <p class="description">
+      May your day be as lovely and<br>
+      beautiful as your smile. 🦋
+    </p>
+
+    <button class="main-btn" onclick="nextScreen('letter')">
+      Aage bhi dekho 🦋
+    </button>
+  </section>
+
+
+  <!-- SCREEN 3 -->
+  <section class="screen" id="letter">
+    <div class="eyebrow">A LITTLE NOTE FOR YOU</div>
+
+    <div class="letter-card">
+      <div class="letter-top">A NOTE, FROM THE HEART ♡</div>
+
+      <div class="letter-flower">🌸</div>
+
+      <h2>Dear Natasha,</h2>
+
+      <p>
+        Pata hai, kuch log life mein aate hain aur bina kuch
+        special kiye bhi har din ko special bana dete hain.
+      </p>
+
+      <p>
+        Tum bhi unhi mein se ek ho. Tumhari smile, tumhari
+        cute si baatein aur tumhara woh special sa nature...
+        sab kuch bahut precious hai.
+      </p>
+
+      <p>
+        Bas meri wish hai ki tumhari life mein kabhi khushiyon
+        ki kami na ho. Tum jo bhi chaho, woh tumhe mile.
+        Aur haan, hamesha aise hi smile karti rehna. 🥹❤️
+      </p>
+
+      <div class="signature">Lots of love ♥</div>
+    </div>
+
+    <button class="main-btn" onclick="nextScreen('wishes')">
+      One More Surprise 🌹
+    </button>
+  </section>
+
+
+  <!-- SCREEN 4 -->
+  <section class="screen" id="wishes">
+    <div class="eyebrow">A FEW THINGS I WISH FOR YOU</div>
+
+    <h2 class="section-heading">
+      Your little bundle<br>of wishes ✨
+    </h2>
+
+    <div class="wish-list">
+
+      <div class="wish">
+        <span>🌹</span>
+        <div>
+          <b>Endless happiness</b>
+          <small>Har din dher saari khushiyan.</small>
+        </div>
+        <i>♡</i>
+      </div>
+
+      <div class="wish">
+        <span>🦋</span>
+        <div>
+          <b>Beautiful memories</b>
+          <small>Har pal ek pyari si yaad bane.</small>
+        </div>
+        <i>♡</i>
+      </div>
+
+      <div class="wish">
+        <span>✨</span>
+        <div>
+          <b>Dreams coming true</b>
+          <small>Jo chaho, woh sab haasil ho.</small>
+        </div>
+        <i>♡</i>
+      </div>
+
+      <div class="wish">
+        <span>❤️</span>
+        <div>
+          <b>Lots of love</b>
+          <small>Hamesha pyaar aur apnapan mile.</small>
+        </div>
+        <i>♡</i>
+      </div>
+
+      <div class="wish">
+        <span>🧿</span>
+        <div>
+          <b>A lifetime of smiles</b>
+          <small>Tumhari smile kabhi kam na ho.</small>
+        </div>
+        <i>♡</i>
+      </div>
+
+    </div>
+
+    <button class="main-btn" onclick="nextScreen('finale')">
+      There's One Last Thing 🎁
+    </button>
+  </section>
+
+
+  <!-- SCREEN 5 -->
+  <section class="screen" id="finale">
+
+    <div class="eyebrow">WAIT... ONE LAST SURPRISE</div>
+
+    <h2 class="section-heading">
+      A little gift<br>for you, Natasha 🎀
+    </h2>
+
+    <p class="description">
+      Tap the gift. There's someone<br>
+      behind this little surprise...
+    </p>
+
+    <button class="gift-button" id="giftButton" onclick="openGift()">
+      <span class="gift-bow">🎀</span>
+      <span class="gift-icon">🎁</span>
+      <small>TAP TO OPEN</small>
+    </button>
+
+    <div class="reveal hidden" id="reveal">
+
+      <div class="roses">🌹 💗 🌹</div>
+
+      <p class="script">This little surprise was made by...</p>
+
+      <h2 class="aryan">ARYAN ❤️</h2>
+
+      <p class="reveal-note">
+        With lots of love, just for you.
+      </p>
+
+      <p class="final-message">
+        I hope this new year of your life brings you
+        everything your heart wishes for. Keep shining,
+        keep smiling and never stop being the beautiful
+        person you are.
+      </p>
+
+      <h3>HAPPY BIRTHDAY ONCE AGAIN! 🎂</h3>
+
+      <p class="made-for">
+        Made with love, just for Natasha. 🎀
+      </p>
+
+      <button class="replay" onclick="replayWebsite()">
+        ↻ Replay the surprise
+      </button>
+
+    </div>
+  </section>
+
+  <footer>MADE WITH ♥ AND A LITTLE MAGIC</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
